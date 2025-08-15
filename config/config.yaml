@@ -1,0 +1,11 @@
+model: "llama3.1:8b-instruct-q4_K_M"
+
+# this model is used within ChatOllma serving server,
+# if you are using vLLM change the serving/inference logic on main/main_graph.py, it's right under the ProjectManager class
+
+
+# Parameters for MCP server usage.
+name: "google_calendar"
+transport: "stdio"
+command: "python"
+abs_path_to_MCP_server: "/Users/mac/Desktop/Projects/Scripts/mcp_langgraph/mcp_servers/google_calendar.py"
